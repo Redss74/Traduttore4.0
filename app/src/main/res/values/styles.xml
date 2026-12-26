@@ -1,0 +1,10 @@
+<resources>
+  <style name="App" parent="@android:style/Theme.DeviceDefault.DayNight">
+    <item name="android:colorAccent">#4F46E5</item>
+  </style>
+  <style name="Foglio" parent="App">
+    <item name="android:windowIsTranslucent">true</item>
+    <item name="android:windowBackground">@android:color/transparent</item>
+    <item name="android:windowNoTitle">true</item>
+  </style>
+</resources>
